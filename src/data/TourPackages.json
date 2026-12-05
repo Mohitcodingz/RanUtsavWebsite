@@ -1,0 +1,16 @@
+{
+    "packages": [
+        {
+            "price": "6,300",
+            "days": "1 Night /2 Days"
+        },
+        {
+            "price": "12,300",
+            "days": "2 Night /3 Days"
+        },
+        {
+            "price": "7,800",
+            "days": "5 Night/ 2 Days"
+        }
+    ]
+}

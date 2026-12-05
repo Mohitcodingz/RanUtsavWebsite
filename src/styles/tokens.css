@@ -1,0 +1,16 @@
+:root {
+  --cta-marigold-dark: #D97706;
+  /* Rich marigold (TopHeader start) */
+  --cta-marigold-mid: #F59E0B;
+  /* Bright golden amber (TopHeader end) */
+  --nav-cream-top: #FFF8EB;
+  /* Soft warm cream (Navbar start) */
+  --nav-cream-bottom: #FDE6C4;
+  /* Warm desert sand (Navbar end) */
+  --fest-bandhani: #C81D4E;
+  /* Crimson CTA button */
+  --text-night: #231F20;
+  /* High-contrast dark text */
+  --bg-salt: #FFFDF9;
+  /* Crisp warm white text */
+}

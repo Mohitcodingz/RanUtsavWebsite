@@ -1,16 +1,20 @@
-{
-    "packages": [
-        {
-            "price": "6,300",
-            "days": "1 Night /2 Days"
-        },
-        {
-            "price": "12,300",
-            "days": "2 Night /3 Days"
-        },
-        {
-            "price": "7,800",
-            "days": "5 Night/ 2 Days"
-        }
-    ]
-}
+[
+    {
+        "id": 1,
+        "price": "6,300",
+        "days": "1 Night /2 Days",
+        "img": "src/assets/img/package1.jpg"
+    },
+    {
+        "id": 2,
+        "price": "12,300",
+        "days": "2 Night /3 Days",
+        "img": "src/assets/img/package2.jpg"
+    },
+    {
+        "id": 3,
+        "price": "7,800",
+        "days": "5 Night/ 2 Days",
+        "img": "src/assets/img/package3.jpg"
+    }
+]

@@ -4,7 +4,7 @@ import HomepageContent from '../../components/homepage/HomepageContent'
 export default function Homepage() {
   return (
     <div>
-      <HomepageContent/>
+      <HomepageContent />
     </div>
   )
 }

@@ -4,7 +4,9 @@ import RanUtsavInfo from './RanUtsavInfo'
 import FeaturePreview from './FeaturePreview'
 import TentCityInfo from './TentCityInfo'
 import Faq from '../faq/Faq'
-import Map from '../../context/map'
+import MapsData from '../../context/MapsData'
+import Footer from '../footer/Footer'
+
 
 export default function HomepageContent() {
   return (
@@ -41,7 +43,8 @@ export default function HomepageContent() {
       <FeaturePreview />
       <TentCityInfo />
       <Faq />
-      <Map className='w-[550px] h-[650px]'/>
+      <MapsData />
+      <Footer />
     </div>
   )
 }

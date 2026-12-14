@@ -1,9 +1,12 @@
 import React from 'react'
+import Footer from '../../components/footer/Footer'
+import SpecialDatesContext from '../../components/SpecialDatesContext'
 
 export default function SpecialDates() {
   return (
     <div>
-         <h1>SpecialDates</h1>
+      <SpecialDatesContext />
+      <Footer />
     </div>
   )
 }

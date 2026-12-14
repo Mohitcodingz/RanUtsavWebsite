@@ -1,5 +1,5 @@
 import React from 'react'
-import PackageCardLists from '../package/PackageCardLists'
+import PackageCardLists from '../accpackage/PackageCardLists'
 import RanUtsavInfo from './RanUtsavInfo'
 import FeaturePreview from './FeaturePreview'
 import TentCityInfo from './TentCityInfo'

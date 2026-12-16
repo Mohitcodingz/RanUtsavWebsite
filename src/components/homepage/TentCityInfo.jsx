@@ -9,7 +9,7 @@ export default function TentCityInfo() {
                 <div className="lg:col-span-5">
                     <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-[var(--nav-cream-bottom)]">
                         <img
-                            src="src/assets/img/amitab-image.jpg"
+                            src="/img/amitab-image.jpg"
                             alt="Amitabh Bachchan - Rann Utsav The Tent City Kutch"
                             className="w-full h-[380px] sm:h-[440px] object-cover object-top hover:scale-105 transition-transform duration-500"
                         />

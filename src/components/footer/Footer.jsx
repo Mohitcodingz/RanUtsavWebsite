@@ -13,7 +13,7 @@ export default function Footer() {
                     {/* Logos Strip (Swap src with your local assets folder path) */}
                     <div className="inline-block bg-white px-4 py-2.5 rounded-lg shadow-xs border border-amber-200/60">
                         <img
-                            src="src/assets/img/logo.png"
+                            src="/img/logo.png"
                             alt="Incredible India, Swachh Bharat, Tripadvisor, IATO"
                             className="h-10 sm:h-11 w-auto object-contain"
                         />

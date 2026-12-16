@@ -13,7 +13,7 @@ export default function HomepageContent() {
     <div>
       <div className="relative w-full h-[460px] md:h-[550px] overflow-hidden">
         <img
-          src="src/assets/img/ranUtsaavBanner.webp"
+          src="/img/ranUtsaavBanner.webp"
           alt="Rann Utsav Banner"
           className="w-full h-full object-center object-cover brightness-90"
         />

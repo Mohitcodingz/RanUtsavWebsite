@@ -4,7 +4,7 @@ export default function PackageContext() {
         <div>
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
                 <img
-                    src="src/assets/img/RanutsavPackage.png"
+                    src="/img/RanutsavPackage.png"
                     alt="Accommodation Banner"
                     className="w-full h-full object-cover object-center"
                 />

@@ -6,7 +6,7 @@ export default function AccContext() {
         {
             label: "Darbari Suite",
             para: "Make your stay at Rann Utsav - The Tent City an absolute royal affair by staying in the Darbari Suite. The Suite provides imperial indulgences, majestic interiors, elegant furnishings, and luxurious amenities, including AC, flat-screen TV, and non-alcoholic minibar, as well as a sit-out area for a campfire.",
-            img: "src/assets/img/DarbariSuite.jpg",
+            img: "/img/DarbariSuite.jpg",
             points: [
                 "Spread across 1,600 sq. ft",
                 "King-sized beds",
@@ -24,7 +24,7 @@ export default function AccContext() {
         {
             label: "Rajwadi Suite",
             para: "The Rajwadi Suite Stay is a magnificent experience, complete with a well-appointed living room furnished with a royal sofa set, a posh master bedroom, a spacious dressing room, an attached bathroom, a delightful private dining area, a sit-out area by the campfire, and amenities such as air conditioning, heating, a flat-screen TV, and a non-alcoholic minibar.",
-            img: "src/assets/img/RajwadiSuite.jpg",
+            img: "/img/RajwadiSuite.jpg",
             points: [
                 "Spread across 900 sq. ft.",
                 "Dressing Room",
@@ -40,7 +40,7 @@ export default function AccContext() {
         {
             label: "Super Premium Tents",
             para: "Introducing the luxury of a premium tent with glamping desires fulfilled. The best thing about the Super Premium Class tents is that they easily connect you to all areas of Rann Utsav - The Tent City.",
-            img: "src/assets/img/SuperPremiumTents.webp",
+            img: "/img/SuperPremiumTents.webp",
             points: [
                 "The Tent City",
                 "Spread across 473 sq. ft.",
@@ -60,7 +60,7 @@ export default function AccContext() {
             {/* Hero Banner */}
             <div className="relative w-full h-[300px] sm:h-[380px] md:h-[450px]">
                 <img
-                    src="src/assets/img/acc1.webp"
+                    src="/img/acc1.webp"
                     alt="Accommodation Banner"
                     className="w-full h-full object-cover object-center"
                 />

@@ -48,21 +48,35 @@ export default function Footer() {
                                 Rann Utsav Packages
                             </Link>
                         </li>
-                        <li>
+                        {/* <li>
                             <Link
                                 to="/tent-city"
                                 className="hover:text-[var(--cta-marigold-dark)] transition-colors"
                             >
                                 Tent City Accommodation
                             </Link>
-                        </li>
+                        </li> */}
                         <li>
                             <Link
-                                to="/contact"
+                                to="/contactUs"
                                 className="hover:text-[var(--cta-marigold-dark)] transition-colors"
                             >
                                 Contact Us
                             </Link>
+                        </li>
+                        <li>
+                            <Link
+                                to="/online-safari-booking"
+                                className="hover:text-[var(--cta-marigold-dark)] transition-colors"
+                            >
+                                Book Safari Online
+                            </Link>
+                        </li>
+                        <li>
+                            <Link to='/aboutUs' 
+                             className="hover:text-[var(--cta-marigold-dark)] transition-colors"
+                            >
+                            About Us</Link>
                         </li>
                     </ul>
                 </div>

@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import { FaPhoneAlt, FaCalendarAlt } from "react-icons/fa";
 
 export default function TopHeader() {
@@ -14,9 +15,9 @@ export default function TopHeader() {
                     <FaPhoneAlt />
                     <span>24x7: 9213006576</span>
                 </a>
-                <button className="px-4 py-2 rounded-md text-[var(--bg-salt)] bg-[var(--fest-bandhani)] hover:brightness-110 transition font-semibold shadow-sm cursor-pointer">
+                <Link to="/online-safari-booking" className="px-4 py-2 rounded-md text-[var(--bg-salt)] bg-[var(--fest-bandhani)] hover:brightness-110 transition font-semibold shadow-sm text-center">
                     Book Online
-                </button>
+                </Link>
             </div>
         </div>
     )

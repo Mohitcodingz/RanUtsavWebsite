@@ -8,6 +8,9 @@ import SpecialDates from './pages/SpecialDates/SpecialDates'
 import ContactUs from './pages/ContactUs/ContactUs'
 import Navbar from './components/navbar/Navbar'
 import ErrorPage from './utils/ErrorPage'
+import AboutUs from './pages/aboutus/AboutUs'
+import SafariBooking from './pages/SafariBooking'
+import TermsPolicy from './pages/TermsPolicy'
 export default function App() {
   return (
     <div>
@@ -21,6 +24,10 @@ export default function App() {
           <Route path='/packages' element={<Packages />} />
           <Route path='/specialDates' element={<SpecialDates />} />
           <Route path='/contactUs' element={<ContactUs />} />
+          <Route path='/aboutUs' element={<AboutUs />} />
+          <Route path='/online-safari-booking' element={<SafariBooking />} />
+          <Route path='/online-kaziranga-safari-booking' element={<SafariBooking />} />
+          <Route path='/terms' element={<TermsPolicy />} />
           <Route path='*' element={<ErrorPage />} />
         </Routes>
       </BrowserRouter>

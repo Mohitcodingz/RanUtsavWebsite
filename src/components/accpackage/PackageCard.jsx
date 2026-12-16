@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import data from '../../data/TourPackages.json'
 import { IoMoonOutline } from "react-icons/io5";
 export default function PackageCard() {
@@ -14,9 +15,14 @@ export default function PackageCard() {
                             </div>
                             <span className='flex flex-row items-center justify-start mb-5'><IoMoonOutline />&nbsp;{e.days}</span>
                             <div className='flex flex-rows items-center justify-between'>
-                                <button className='w-auto h-auto rounded-[10px] text-white-800 bg-red-500 p-2 text-white hover:cursor-pointer'>Inquiry Now</button>
-                                <button className='min-w-[100px] text-center w-auto
-                                 h-auto rounded-[10px] text-white-800 bg-red-500 p-2 text-white hover:cursor-pointer'>Book Now</button>
+                                <Link
+                                    to="/online-safari-booking"
+                                    state={{ mode: 'inquiry' }}
+                                    className='w-auto h-auto rounded-[10px] text-white-800 bg-red-500 p-2 text-white hover:cursor-pointer'>Inquiry Now</Link>
+                                <Link
+                                    to="/online-safari-booking"
+                                    state={{ package: { label: e.days, price: e.price } }}
+                                    className='min-w-[100px] text-center w-auto h-auto rounded-[10px] text-white-800 bg-red-500 p-2 text-white hover:cursor-pointer'>Book Now</Link>
                             </div>
                         </div>
                     )

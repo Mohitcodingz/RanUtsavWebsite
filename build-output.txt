@@ -1,0 +1,89 @@
+[36mvite v8.4.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 65 modules transformed.
+[31m✗[39m Build failed in 2.48s
+[31merror during build:
+[31mBuild failed with 1 error:
+
+[plugin @rolldown/plugin-babel] D:/OFFICE WORK/RanUtsavWebsite/src/pages/SafariBooking.jsx:334:20
+RolldownError: [BabelError] D:\OFFICE WORK\RanUtsavWebsite\src\pages\SafariBooking.jsx: Unexpected token, expected "," (334:20)
+
+[0m [90m 332 |[31m                     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 333 |[31m
+[31m[1m>[22m[31m[90m 334 |[31m                     {[90m/* Right: Summary */[31m}
+ [90m     |[31m                     [31m[1m^[22m[31m
+ [90m 335 |[31m                     [33m<[31m[33maside[31m className[33m=[31m[32m"lg:col-span-5 lg:sticky lg:top-6 space-y-5"[31m[33m>[31m
+ [90m 336 |[31m                         {[90m/* Booking Summary */[31m}
+ [90m 337 |[31m                         [33m<[31m[33mdiv[31m className[33m=[31m[32m"bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6"[31m[33m>[31m[0m
+    at error (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/node_modules/rolldown/dist/shared/logs-BZ4h6bri.mjs:166:24)
+    at TransformPluginContextImpl.error (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/node_modules/rolldown/dist/shared/create-bundler-option-BsAwgu1u.mjs:1869:10)
+    at TransformPluginContextImpl.handler (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/@rolldown/plugin-babel/dist/index.mjs:449:11)
+Caused by:
+  SyntaxError: D:\OFFICE WORK\RanUtsavWebsite\src\pages\SafariBooking.jsx: Unexpected token, expected "," (334:20)
+  
+  [0m [90m 332 |[31m                     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+   [90m 333 |[31m
+  [31m[1m>[22m[31m[90m 334 |[31m                     {[90m/* Right: Summary */[31m}
+   [90m     |[31m                     [31m[1m^[22m[31m
+   [90m 335 |[31m                     [33m<[31m[33maside[31m className[33m=[31m[32m"lg:col-span-5 lg:sticky lg:top-6 space-y-5"[31m[33m>[31m
+   [90m 336 |[31m                         {[90m/* Booking Summary */[31m}
+   [90m 337 |[31m                         [33m<[31m[33mdiv[31m className[33m=[31m[32m"bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6"[31m[33m>[31m[0m
+      at constructor (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:369:19)
+      at JSXParserMixin.raise (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:6612:19)
+      at JSXParserMixin.unexpected (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:6632:16)
+      at JSXParserMixin.expect (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:6952:12)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8645:14)
+      at JSXParserMixin.parseExprAtom (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8313:23)
+      at JSXParserMixin.parseExprAtom (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4781:20)
+      at JSXParserMixin.parseExprSubscripts (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8048:23)
+      at JSXParserMixin.parseUpdate (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8033:21)
+      at JSXParserMixin.parseMaybeUnary (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8013:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7859:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7953:34)
+      at JSXParserMixin.parseExprOpRightExpr (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7948:21)
+      at JSXParserMixin.parseExprOp (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7914:27)
+      at JSXParserMixin.parseExprOp (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7920:21)
+      at JSXParserMixin.parseExprOps (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7868:17)
+      at JSXParserMixin.parseMaybeConditional (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7841:23)
+      at JSXParserMixin.parseMaybeAssign (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7789:21)
+      at JSXParserMixin.parseExpressionBase (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7737:23)
+      at D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7733:39
+      at JSXParserMixin.allowInAnd (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:9416:12)
+      at JSXParserMixin.parseExpression (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7733:17)
+      at JSXParserMixin.jsxParseExpressionContainer (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4649:31)
+      at JSXParserMixin.jsxParseElementAt (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4728:36)
+      at JSXParserMixin.jsxParseElementAt (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4715:32)
+      at JSXParserMixin.jsxParseElementAt (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4715:32)
+      at JSXParserMixin.jsxParseElementAt (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4715:32)
+      at JSXParserMixin.jsxParseElement (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4766:17)
+      at JSXParserMixin.parseExprAtom (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4776:19)
+      at JSXParserMixin.parseExprSubscripts (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8048:23)
+      at JSXParserMixin.parseUpdate (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8033:21)
+      at JSXParserMixin.parseMaybeUnary (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8013:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7859:61)
+      at JSXParserMixin.parseExprOps (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7864:23)
+      at JSXParserMixin.parseMaybeConditional (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7841:23)
+      at JSXParserMixin.parseMaybeAssign (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7789:21)
+      at D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7753:39
+      at JSXParserMixin.allowInAnd (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:9416:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7753:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:9483:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8659:28)
+      at JSXParserMixin.parseExprAtom (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8313:23)
+      at JSXParserMixin.parseExprAtom (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:4781:20)
+      at JSXParserMixin.parseExprSubscripts (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8048:23)
+      at JSXParserMixin.parseUpdate (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8033:21)
+      at JSXParserMixin.parseMaybeUnary (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:8013:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7859:61)
+      at JSXParserMixin.parseExprOps (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7864:23)
+      at JSXParserMixin.parseMaybeConditional (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7841:23)
+      at JSXParserMixin.parseMaybeAssign (D:\OFFICE WORK\RanUtsavWebsite\node_modules\@babel\parser\lib\index.js:7789:21)[31m
+    at aggregateBindingErrorsIntoJsError (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+    at #build (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+    at async buildEnvironment (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/dist/node/chunks/node.js:35240:66)
+    at async Object.build (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/dist/node/chunks/node.js:35680:19)
+    at async Object.buildApp (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/dist/node/chunks/node.js:35677:153)
+    at async CAC.<anonymous> (file:///D:/OFFICE%20WORK/RanUtsavWebsite/node_modules/vite/dist/node/cli.js:1032:3) {
+  errors: [Getter/Setter]
+}[39m

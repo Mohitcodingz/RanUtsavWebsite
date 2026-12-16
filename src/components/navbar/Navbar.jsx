@@ -9,6 +9,8 @@ export default function Navbar() {
             <Link to="/packages" className="hover:text-[var(--fest-bandhani)] transition-colors">Packages</Link>
             <Link to="/specialDates" className="hover:text-[var(--fest-bandhani)] transition-colors">Special Dates</Link>
             <Link to="/contactUs" className="hover:text-[var(--fest-bandhani)] transition-colors">Contact Us</Link>
+            {/* <Link to="/online-safari-booking" className="hover:text-[var(--fest-bandhani)] transition-colors">Book Safari</Link> */}
+            {/* <Link to="/aboutUs" className='hover:text-[var(--fest-bandhani)] transition-colors'>About Us</Link> */}
         </nav>
     )
 }

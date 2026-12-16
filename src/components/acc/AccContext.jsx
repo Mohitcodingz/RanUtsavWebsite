@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 export default function AccContext() {
     const preview = [
@@ -86,7 +87,7 @@ export default function AccContext() {
                     >
                         {/* Text Content */}
                         <div className={`space-y-4 ${index % 2 === 1 ? 'md:order-2' : ''}`}>
-                            <h2 className="text-2xl md:text-3xl font-bold text-[var(--fest-bandhani)]">0
+                            <h2 className="text-2xl md:text-3xl font-bold text-[var(--fest-bandhani)]">
                                 {item.label}
                             </h2>
                             <p className="text-sm md:text-base leading-relaxed text-[var(--text-night)]/80">
@@ -100,12 +101,20 @@ export default function AccContext() {
                             </ul>
 
                             <div className="flex flex-wrap gap-3 pt-2">
-                                <button className="px-5 py-2.5 rounded-md border border-[var(--fest-bandhani)] text-[var(--fest-bandhani)] font-medium cursor-pointer hover:bg-[var(--fest-bandhani)] hover:text-white transition">
+                                <Link
+                                    to="/online-safari-booking"
+                                    state={{ mode: 'inquiry' }}
+                                    className="px-5 py-2.5 rounded-md border border-[var(--fest-bandhani)] text-[var(--fest-bandhani)] font-medium cursor-pointer hover:bg-[var(--fest-bandhani)] hover:text-white transition"
+                                >
                                     Inquiry Now
-                                </button>
-                                <button className="px-5 py-2.5 rounded-md bg-[var(--cta-marigold-dark)] text-white font-medium cursor-pointer hover:opacity-90 transition">
+                                </Link>
+                                <Link
+                                    to="/online-safari-booking"
+                                    state={{ package: { label: item.label } }}
+                                    className="px-5 py-2.5 rounded-md bg-[var(--cta-marigold-dark)] text-white font-medium cursor-pointer hover:opacity-90 transition inline-block"
+                                >
                                     Book Now
-                                </button>
+                                </Link>
                             </div>
                         </div>
 

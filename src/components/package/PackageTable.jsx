@@ -1,5 +1,6 @@
 import { LuCoffee, LuCroissant, LuSoup, LuCupSoda, LuUtensilsCrossed } from "react-icons/lu";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 const MEALS = [
     { time: '6:00 - 6:30', label: 'Morning Tea', Icon: LuCoffee },
     { time: '07:30 - 10:00', label: 'Breakfast', Icon: LuCroissant },
@@ -104,18 +105,20 @@ export default function PackageTable() {
 
             {/* Actions */}
             <div className="flex justify-center gap-3 pt-1">
-                <button
-                    type="button"
+                <Link
+                    to="/online-safari-booking"
+                    state={{ mode: 'inquiry' }}
                     className="bg-[#DFC8B8] hover:bg-[#d2b7a5] text-black font-bold text-sm uppercase px-6 py-2.5 rounded-lg cursor-pointer"
                 >
                     Inquiry Now
-                </button>
-                <button
-                    type="button"
-                    className="bg-[#5C3A21] hover:bg-[#492e1a] text-white font-bold text-sm uppercase px-6 py-2.5 rounded-lg cursor-pointer"
+                </Link>
+                <Link
+                    to="/online-safari-booking"
+                    state={{ package: { label: current.label } }}
+                    className="bg-[#5C3A21] hover:bg-[#492e1a] text-white font-bold text-sm uppercase px-6 py-2.5 rounded-lg cursor-pointer text-center"
                 >
                     Book Now
-                </button>
+                </Link>
             </div>
 
             {/* Compact Info Footer */}
